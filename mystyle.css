@@ -1,0 +1,68 @@
+* {
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+}
+.card-container {
+/* border: 1px solid green;
+width: 500px;
+ height: 500px; */
+display: flex;
+justify-content: center;
+align-items: center;
+}
+body {
+    background-color: hsl(0, 0%, 8%);
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.card {
+    background-color: hsl(0, 0%, 12%);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    width: 360px;
+}
+.name {
+    font-size: 25px;
+    margin-bottom: 10px;
+    weight: 600;
+    color: white;
+    font-family: "Inter", sans-serif;
+}
+.location {
+    color:  hsl(75, 94%, 57%);
+    font-size: 14px;
+    font-family: "Inter", sans-serif;
+    margin-bottom: 18px;
+}
+.quotes {
+    font-size: 14px;
+    font-family: "Inter", sans-serif;
+    color: grey;
+    margin-bottom: 22px;
+}
+.profile-img {
+    margin-bottom: 20px;
+    width: 90px;
+    height: 90px;
+    margin-top: 10px;
+    border-radius: 50px;
+}
+.social-buttons button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 0;
+    margin: 12px;
+    margin-left: auto;
+    /* margin-right: auto; */
+    margin-bottom: 8px;
+    background-color:  hsl(0, 0%, 20%);
+    color: white;
+    font-size: 14px;
+    font-family: "Inter", sans-serif;
+}
