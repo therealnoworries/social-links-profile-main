@@ -28,7 +28,7 @@ body {
 .name {
     font-size: 25px;
     margin-bottom: 10px;
-    weight: 600;
+    font-weight: 600;
     color: white;
     font-family: "Inter", sans-serif;
 }
