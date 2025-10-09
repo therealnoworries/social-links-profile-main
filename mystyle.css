@@ -59,10 +59,17 @@ body {
     border: 0;
     margin: 12px;
     margin-left: auto;
-    /* margin-right: auto; */
     margin-bottom: 8px;
     background-color:  hsl(0, 0%, 20%);
     color: white;
     font-size: 14px;
     font-family: "Inter", sans-serif;
+}
+.social-buttons button:hover {
+    background-color: purple;
+}
+@media screen (min-width 768px) {
+    .card {
+        max-width: 300px;
+    }
 }
