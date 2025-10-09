@@ -68,7 +68,7 @@ body {
 .social-buttons button:hover {
     background-color: purple;
 }
-@media screen (min-width 768px) {
+@media screen and (min-width: 768px) {
     .card {
         max-width: 300px;
     }
